@@ -21,7 +21,7 @@ variable "sg_names" {
         #backend application load balancer
         # "backend_alb",
         "openvpn",
-        "eks_control_plance",
+        "eks_control_plane",
         "eks_node"
     ]
 }
