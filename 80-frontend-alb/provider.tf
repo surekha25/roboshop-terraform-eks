@@ -7,7 +7,7 @@ terraform {
   }
   backend "s3" {
       bucket         = "tf-remote-bkt9776-dev"
-      key            = "roboshop-dev-frontend-alb"
+      key            = "roboshop-eks-ingress-alb"
       region         = "us-east-1"
       use_lockfile   = true
       encrypt        = true      
